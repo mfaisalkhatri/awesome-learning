@@ -487,6 +487,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [ISTQB Testing Certification Sample Question Papers With Answers](https://www.softwaretestinghelp.com/istqb-testing-certification-sample-question-papers-with-answers/)
 - [Free ISTQB Sample Question Paper downloads](https://www.istqbdumps.org/)
 - [ISTQB FREE Updates](https://www.softwaretestinghelp.com/istqb-free-updates/)
+- [QA-ace – Free ISTQB Glossary, Certification Guides, and Exam Simulator](https://qa-ace.com/en)
 
 </details>
 
