@@ -487,6 +487,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [ISTQB Testing Certification Sample Question Papers With Answers](https://www.softwaretestinghelp.com/istqb-testing-certification-sample-question-papers-with-answers/)
 - [Free ISTQB Sample Question Paper downloads](https://www.istqbdumps.org/)
 - [ISTQB FREE Updates](https://www.softwaretestinghelp.com/istqb-free-updates/)
+- [Certopolis - Free ISTQB Foundation Level (CTFL v4.0) practice questions, played as a town-building game](https://certopolis.com/?src=awesome-qa-learning)
 
 </details>
 
