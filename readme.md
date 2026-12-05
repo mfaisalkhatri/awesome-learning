@@ -1199,6 +1199,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [What is IAST](https://www.softwaretestinghelp.com/what-is-iast/)
 - [Difference between DAST,SAST, IAST and RAST](https://www.softwaretestinghelp.com/differences-between-sast-dast-iast-and-rasp/)
 - [SAST, DAST and IAST](https://www.getastra.com/blog/security-audit/interactive-application-security-testing/)
+- [DAST behind a login: authenticated scanning](https://dedsecops.com/blog/dast-behind-login-authenticated-scanning/?utm_source=awesome-learning&utm_medium=directory)
 - [CyberSecurity - Codeacademy](https://www.codecademy.com/catalog/subject/cybersecurity)
 - [Collection of Penetration Testing resources](https://github.com/wtsxDev/Penetration-Testing#penetration-testing-resources)
 - [Penetration Testing Full Course - FreeCodeCamp.org](https://www.freecodecamp.org/news/full-penetration-testing-course/)
