@@ -376,6 +376,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Regression Testing: Techniques, Tools & Best Practices](https://keploy.io/blog/community/regression-testing-an-introductory-guide)
 - [Black Box vs White Box Testing: Differences & Techniques](https://keploy.io/blog/community/black-box-testing-and-white-box-testing-a-complete-guide)
 - [Black Box Testing Techniques: A Practical Guide](https://keploy.io/blog/community/black-box-testing-techniques)
+- [Software Testing Basics Simplified: A Guide for Beginners](https://keploy.io/blog/community/software-testing-basics)
 - [Mutation Testing](https://testing.googleblog.com/2021/04/mutation-testing.html)
 - [Actions to be taken by a QA on finding a Critical Issue in Production](https://medium.com/@iamfaisalkhatri/actions-to-be-taken-by-a-qa-on-finding-a-critical-issue-in-production-b58acf716bed)
 - [What questions should I ask as a new QA in the Team/Organization?](https://medium.com/@iamfaisalkhatri/what-questions-should-i-ask-as-a-new-qa-in-the-team-organization-459cc2f69017)
