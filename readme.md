@@ -1829,6 +1829,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [JSON comparison](https://jsoncompare.org/)
 - [Generate Fake files](https://www.fakefilegenerator.com/generate-file.php)
 - [Base64 Converter](https://www.base64decode.org/)
+- [Base64Doc - Identify and save files from Base64 API responses](https://base64doc.com/base64-to-file)
 - [Random Test Data Generator](https://www.mockaroo.com/)
 - [Free API Mocking - Beeceptor](https://beeceptor.com/)
 - [Random Data Generator Library](https://www.datafaker.net/)
