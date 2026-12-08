@@ -1987,6 +1987,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Building an AI Browser Test Agent: Run Automation Tests Using Plain English](https://medium.com/gitconnected/building-an-ai-browser-test-agent-run-automation-tests-using-plain-english-06fd8c47e12d?sharedUserId=iamfaisalkhatri)
 - [AI in Software Testing: What Testers Need to Know](https://medium.com/gitconnected/ai-in-software-testing-what-testers-need-to-know-941900d0d26f?sharedUserId=iamfaisalkhatri)
 - [AI in Software Testing: What Testers Need to Know - Video Tutorial](https://youtu.be/3qDq5Za5_30?si=47PohqWr0gs8sxEN)
+- [Tivrin Public MCP & Career Intelligence](https://tivrin.com/connector) - Zero-auth Streamable HTTP MCP server, OpenAPI spec, and open career benchmarks across 465,000+ live roles in 21+ markets
 </details>
 
 <details>
