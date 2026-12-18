@@ -1516,6 +1516,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Database Testing Tutorial - Tutorialspoint](https://www.tutorialspoint.com/database_testing/index.htm)
 - [Database Testing - tpointtech](https://www.tpointtech.com/database-testing)
 - [Introduction to Database Testing](https://circleci.com/blog/intro-db-testing/)
+- [When Five Rows and $100 Match, Check the Duplicates - SQL EXCEPT Reconciliation Exercise](https://github.com/Quorum-Proof/quorumproof-verify/discussions/38)
 
 </details>
  
