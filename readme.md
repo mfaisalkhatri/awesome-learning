@@ -602,6 +602,8 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Vibe Testing with Selenium: Evaluating Real User Experience](https://medium.com/gitconnected/vibe-testing-with-selenium-evaluating-real-user-experience-69f30810906b)
 - [How to Build an AI Agent to Generate Selenium WebDriver Tests in Java: A Practical Guide for Test Automation Engineers](https://medium.com/@iamfaisalkhatri/how-to-build-an-ai-agent-to-generate-selenium-webdriver-tests-in-java-a-practical-guide-for-test-6fbaf27c53cf)
 - [Selenium AI Test Generator | Generate Selenium Java Automation Code Using AI from Plain English - Video Tutorial](https://youtu.be/YmukML3G2Wo)
+- [Selenium Java Practice Exercises - 70 Assignments Run in Real Chrome and Checked Instantly](https://tools.codekru.com/selenium-learning)
+- [Selenium Python Practice Exercises - 80 Assignments Run in Real Chrome and Checked Instantly](https://tools.codekru.com/selenium-python-learning)
 
 </details>
 
@@ -659,6 +661,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [How to use Authentication setup in Playwright TypeScript](https://medium.com/gitconnected/how-to-use-authentication-setup-in-playwright-typescript-f54bc68356f4?sharedUserId=iamfaisalkhatri)
 - [Network Interception with Playwright TypeScript](https://medium.com/gitconnected/network-interception-with-playwright-typescript-0dd32195848b?sharedUserId=iamfaisalkhatri)
 - [Parallel Testing in Playwright with TypeScript: A Practical Guide to Workers & Cross-Browser Testing](https://levelup.gitconnected.com/parallel-testing-in-playwright-with-typescript-a-practical-guide-to-workers-cross-browser-testing-a407f6e7e2c2?sharedUserId=iamfaisalkhatri)
+- [Playwright Practice Exercises - 70 Assignments on a Live Site, Checked Instantly](https://tools.codekru.com/playwright-learning)
 
 </details>
 
