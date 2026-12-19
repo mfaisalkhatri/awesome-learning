@@ -1518,6 +1518,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Database Testing Tutorial - Tutorialspoint](https://www.tutorialspoint.com/database_testing/index.htm)
 - [Database Testing - tpointtech](https://www.tpointtech.com/database-testing)
 - [Introduction to Database Testing](https://circleci.com/blog/intro-db-testing/)
+- [Hands-On SQLite Join & Foreign-Key Reconciliation Lab - DataSimula](https://datasimula.com/guides/synthetic-invoice-data/)
 
 </details>
  
