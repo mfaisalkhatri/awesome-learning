@@ -1404,6 +1404,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Automated Tools for Testing Accessibility](https://accessibility.huit.harvard.edu/auto-tools-testing)
 - [Test your app's accessibility](https://developer.android.com/guide/topics/ui/accessibility/testing)
 - [The Ultimate Guide to Accessibility Testing](https://info.usablenet.com/accessibility-testing)
+- [Accessibility Evidence Checklist for Shopify Stores](https://accessibility-evidence.netlify.app/)
 
 </details>
 
