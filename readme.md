@@ -118,7 +118,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Full Stack Academy](https://www.fullstackacademy.com/blog/learn-javascript-for-free-13-online-tutorials-resources)
 - [Awesome-JavaScript](https://github.com/sorrycc/awesome-javascript)
 - [Learn JavaScript - Codecademy](https://www.codecademy.com/learn/introduction-to-javascript)
-- [JavaScript Design Patterns](https://www.patterns.dev/)
+- [JavaScript Design Patterns](https://github.com/PatternsDev/skills)
 - [JavaScript Design Patterns – Explained with Examples](https://www.freecodecamp.org/news/javascript-design-patterns-explained/)
 
 </details>
@@ -1829,6 +1829,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Tools</summary>
 
+- [Explora - Exploratory Testing Assistant](https://marketplace.visualstudio.com/items?itemName=mfaisalkhatri.explora-manual-testing)
 - [CheckSheets.zip](https://cheatsheets.zip/)
 - [DevSheets.io](https://devsheets.io/)
 - [JSON comparison](https://jsoncompare.org/)
