@@ -313,6 +313,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [System Design Resources](https://github.com/InterviewReady/system-design-resources)
 - [System Design Learning Resources](https://github.com/ashishps1/awesome-system-design-resources)
 - [Awesome System Design](https://github.com/alexpate/awesome-design-systems)
+- [Grokking System Design](https://github.com/design-gurus/grokking-system-design)
 - [ByteByteGo - YouTube](https://www.youtube.com/channel/UCZgt6AzoyjslHTC9dz0UoTw)
 - [System Design for Beginners Course](https://youtu.be/m8Icp_Cid5o?si=4gXNn79VpQLQDBoE)
 - [Head First Software Development PDF](https://pawangkp.wordpress.com/wp-content/uploads/2010/08/oreilly-head-first-software-development-2008.pdf)
