@@ -1948,6 +1948,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Allure Report hands-on guide](https://automation.eurostarsoftwaretesting.com/allure-report-hands-on-guide/)
 - [Allure Report with GitHub Actions](https://blog.devops.dev/allure-report-with-github-actions-36df3c9684a7)
 - [How to generate Allure Report with GitHub Actions](https://youtu.be/AAE-h9x1q_0?si=COi1Ay7C-xRe1nXt)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 </details>
 
