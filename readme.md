@@ -325,6 +325,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Free Tutorials and Courses</summary>
 
+- [Mockatoo OAuth E2E Testing Guides](https://mockatoo.globalunderdog.com/docs) - Free hosted mock OAuth provider with Playwright, Cypress, and Selenium guides for testing Google, Microsoft, GitHub, and five other social sign-in flows in CI.
 - [QA Roadmap](https://roadmap.sh/qa)
 - [Software Testing Course – Playwright, E2E, and AI Agents](https://youtu.be/jydYq7oAtD8)
 - [Test Automation University](https://testautomationu.applitools.com/)
