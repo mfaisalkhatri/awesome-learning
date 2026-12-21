@@ -538,6 +538,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Learn Git and GitLab Tutorial For Beginners | Full Course [2024]](https://youtu.be/NK2BrGpA9wI)
 - [Learn GitLab in 3 Hours | GitLab Complete Tutorial For Beginners](https://youtu.be/8aV5AxJrHDg?si=FyattuGYOCnjwxI5)
 - [Learn Git with Hands-on Labs](https://labex.io/learn/git)
+- [Git Rescue Lab - Interactive Git recovery exercises](https://deepakdevlabs18.github.io/git-rescue-lab/)
 
 </details>
 
