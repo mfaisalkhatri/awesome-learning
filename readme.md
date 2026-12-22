@@ -1972,6 +1972,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [AI System Design Interview](https://github.com/landedjobs/ai-system-design-interview)
 - [DeepLearning - AI for everyone](https://www.deeplearning.ai/courses/ai-for-everyone/)
 - [Top Free AI Engineering Courses to Learn in 2026](https://medium.com/@iamfaisalkhatri/top-free-ai-engineering-courses-to-learn-in-2026-5b12e2b0b877)
+- [2026–2027 Tech and AI certification checklists](https://github.com/yingjieapple2026-tech/2027-cert-blueprint-checklists) - Free MIT-licensed blueprints, scenario drills, printable sheets, and Anki decks for cloud, security, developer, and AI exams.
 - [AI for Beginners](https://github.com/microsoft/ai-for-beginners)
 - [IoT for Beginners](https://github.com/microsoft/IoT-For-Beginners)
 - [Data Science for Beginners](https://github.com/microsoft/Data-Science-For-Beginners)
