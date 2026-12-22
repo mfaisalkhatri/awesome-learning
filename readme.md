@@ -1423,6 +1423,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [RatedWithAI](https://ratedwithai.com) - AI-powered WCAG 2.2 and ADA compliance scanner
 - [Lighthouse](https://developer.chrome.com/docs/lighthouse/) - Google's automated tool for improving web page quality including accessibility
 - [Accessibility Insights](https://accessibilityinsights.io/) - Microsoft's accessibility testing tools for web and Windows
+- [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) - Free browser-based WCAG 2.1/2.2 AA/AAA contrast, alpha-scrim, and zero-CLS HTML5 video poster accessibility checker
 </details>
 
 # Database Testing
