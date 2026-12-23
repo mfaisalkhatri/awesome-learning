@@ -47,6 +47,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [DevOps Roadmap by Milan Milanovic](https://github.com/milanm/DevOps-Roadmap)
 - [Threat Modelling Roadmap by Hysn Technologies Inc](https://github.com/hysnsec/awesome-threat-modelling)
 - [Developer Roadmaps](https://roadmap.sh/)
+- [QA Automation Engineer Career Roadmap by Greater Insights](https://greaterinsights.in/knowledge-bank/qa-automation-engineer-career-roadmap)
 
 # Awesome Open Source
 
