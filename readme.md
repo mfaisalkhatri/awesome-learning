@@ -1022,6 +1022,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Pact.io - Community videos and articles](https://docs.pact.io/blogs_videos_and_articles)
 - [How to Use Pact to Contract Test your Event-Driven System](https://solace.com/blog/how-to-use-pact-to-contract-test-your-event-driven-system/)
 - [Contract Testing: Who’s Who in the Process](https://noraweisser.com/2025/01/24/contract-testing-whos-who-in-the-process/)
+- [What Is Contract Testing? How It Works, Types and Examples](https://keploy.io/blog/community/what-is-contract-testing-a-knowledge-guide)
 
 </details>
 
