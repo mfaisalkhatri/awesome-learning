@@ -1864,6 +1864,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Top Ways to Boost Team Morale and Increase Productivity](https://medium.com/@iamfaisalkhatri/top-ways-to-boost-team-morale-and-increase-productivity-626219502e75)
 - [HTTP Cats - A website detailing different status codes](https://http.cat/)
 - [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - Agentic AI Testing platform for deterministic offline CI checks on recorded AI agent traces
+- [SDETdojo - Free Offline Browser QA Tools](https://sdetdojo.in/tools.html) - 17 free, zero-login QA utilities running locally in browser memory (SQLite WASM sandbox, JSON diff, JWT decoder, regex tester, Base64, Cron, CIDR), plus SDET interview prep guides.
 
 </details>
 
