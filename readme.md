@@ -1863,6 +1863,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Dummy Text Generator](https://www.webtools.services/dummy-text-generator)
 - [Top Ways to Boost Team Morale and Increase Productivity](https://medium.com/@iamfaisalkhatri/top-ways-to-boost-team-morale-and-increase-productivity-626219502e75)
 - [HTTP Cats - A website detailing different status codes](https://http.cat/)
+- [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - Agentic AI Testing platform for deterministic offline CI checks on recorded AI agent traces
 
 </details>
 
