@@ -1693,6 +1693,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [GitHub Actions Tutorial - Basic Concepts and CI/CD Pipeline with Docker](https://www.youtube.com/watch?v=R8_veQiYBjI)
 - [How to setup Github Actions for Java with Maven project?](https://medium.com/@iamfaisalkhatri/how-to-setup-github-actions-for-java-with-maven-project-b6fe394be508)
 - [GitHub Actions for testing - Test Automation University](https://testautomationu.applitools.com/github-actions-for-testing/)
+- [Accelerating your test suite in CI: parallel workers, sharding and what each one costs](https://depot.dev/blog/accelerating-test-suites)
 
 </details>
 
