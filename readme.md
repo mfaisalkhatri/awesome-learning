@@ -1980,6 +1980,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Top Free AI Engineering Courses to Learn in 2026](https://medium.com/@iamfaisalkhatri/top-free-ai-engineering-courses-to-learn-in-2026-5b12e2b0b877)
 - [2026–2027 Tech and AI certification checklists](https://github.com/yingjieapple2026-tech/2027-cert-blueprint-checklists) - Free MIT-licensed blueprints, scenario drills, printable sheets, and Anki decks for cloud, security, developer, and AI exams.
 - [AI for Beginners](https://github.com/microsoft/ai-for-beginners)
+- [AIDAN Learn - Free AI Courses for Beginners](https://aidan.agentcat.app/learn?lang=en) - Five short text courses (28 lessons) on how AI answers are made, checking AI output, delegating to AI assistants, coding agents, and choosing models. No sign-up. Available in English, Korean, Japanese, and Chinese.
 - [IoT for Beginners](https://github.com/microsoft/IoT-For-Beginners)
 - [Data Science for Beginners](https://github.com/microsoft/Data-Science-For-Beginners)
 - [Prompting Guide](https://www.promptingguide.ai)
