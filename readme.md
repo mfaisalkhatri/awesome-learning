@@ -1249,6 +1249,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [Burp Suite Professional video tutorials](https://portswigger.net/burp/pro/video-tutorials)
 - [Burp Suite Tutorial – Getting Started With Burp Suite Tool - Software Testing Help](https://www.softwaretestinghelp.com/burp-suite-tutorial/)
 - [Burp Suite Tutorials - TryHackMe](https://tryhackme.com/module/learn-burp-suite)
+- [Sumlator Security Audit](https://github.com/sumlator/sumlator-security-audit) - Free, zero-login passive web security testing platform, MIT CLI, GitHub Action (SARIF 2.1.0), and 20-tool MCP server for HTTP security headers, TLS/SSL, SPF/DMARC/DNSSEC/CAA, and web CVE auditing across 6.6M+ sites.
 </details>
 
 # Performance Testing
