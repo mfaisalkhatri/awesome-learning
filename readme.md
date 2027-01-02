@@ -1964,6 +1964,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <summary>AI</summary>
 
 - [AI Engineer Roadmap](https://roadmap.sh/ai-engineer)
+- [AI Engineer Roadmap 2027](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md) - Test a support assistant against 96 saved questions and check for regressions.
 - [AI and Data Scientist Roadmap](https://roadmap.sh/ai-data-scientist)
 - [What is AI? A Quick-Start Guide For Beginners](https://www.datacamp.com/blog/what-is-ai-quick-start-guide-for-beginners)
 - [MIT 6.034 Artificial Intelligence](https://www.youtube.com/playlist?list=PLUl4u3cNGP63gFHB6xb-kVBiQHYe_4hSi)
@@ -2008,6 +2009,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <summary>Machine Learning</summary>
 
 - [MLOps Roadmap](https://roadmap.sh/mlops)
+- [ML Engineer Roadmap 2027](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md) - Test a churn model with late orders, duplicate events and a daily limit on calls.
 - [Machine Learning Free Course by Standford University](https://see.stanford.edu/Course/CS229)
 - [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)
 - [Machine Learning with Python](https://www.freecodecamp.org/learn/machine-learning-with-python)
