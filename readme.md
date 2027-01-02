@@ -198,6 +198,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 - [What is Polymorphism in Python? Explained with an Example](https://www.freecodecamp.org/news/what-is-polymorphism-in-python-example/)
 - [Learn Python - Coddy (free interactive course)](https://coddy.tech/landing/python)
 - [Coffee Break Python Workbook - 127 Python Puzzles to Push You from Zero to Hero](https://www.amazon.com/dp/B07WQR91PF)
+- [Learn Python for Beginners - Boot.dev (first 3 chapters free)](https://www.boot.dev/courses/learn-python-beginners)
 
 </details>
 
